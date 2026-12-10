@@ -63,14 +63,7 @@
   "overrides": {
     "fast-xml-parser": "^5.4.1",
     "@electron/rebuild": "^4.0.3",
-    "@electron/asar@^4": {
-      "glob": "^14.0.2",
-      "minimatch": "^11.0.5"
-    },
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.5"
-    },
-    "tar": "^7.5.22",
+    "node-gyp": "^13.2.0",
     "serialize-javascript": "^7.0.5",
     "tmp": "^0.2.7"
   },
