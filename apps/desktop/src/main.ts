@@ -1,7 +1,6 @@
 import { app, BrowserWindow, protocol, screen } from 'electron';
 import { appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
-import started from 'electron-squirrel-startup';
 import {
   e2eRemoteDebuggingPort,
   e2eRunId,
@@ -82,11 +81,6 @@ const resolveAppIconPath = (): string | null => {
 
   return null;
 };
-
-// Handle creating/removing shortcuts on Windows when installing/uninstalling.
-if (started) {
-  app.quit();
-}
 
 if (isE2EMode && e2eRemoteDebuggingPort) {
   app.commandLine.appendSwitch('remote-debugging-port', e2eRemoteDebuggingPort);
